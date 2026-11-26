@@ -1,0 +1,141 @@
+{
+  "slug": "fence-gate-guide",
+  "description": "How wide to make a fence gate, when you need a double drive gate, and how to keep a gate from sagging. A plain guide for Middle Tennessee homeowners.",
+  "dek": "The gate is the part of a fence you touch every day, and it is the part most likely to give you trouble. A gate that is too narrow, swings the wrong way, or sags after a year can make a good fence frustrating to live with. A few decisions made before the fence goes in prevent nearly all of it.",
+  "sections": [
+    {
+      "heading": "Start with what has to fit through",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Walk your yard and list everything that needs to get in and out: people with trash cans, a wheelbarrow, a push mower, a riding mower, a utility trailer, a truck, a boat. Measure the widest one, including the mower deck with its side chute, or the trailer with its fenders. Then add room to spare. A gate that fits with an inch on each side will get scraped every week."
+        },
+        {
+          "type": "p",
+          "text": "General guidance most homeowners find useful:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Walk gates** are often about 4 feet wide, which handles people, bins and a push mower.",
+            "**Riding mowers** usually need a wider single gate or a double gate. Measure yours before you decide.",
+            "**Truck or trailer access** usually means a double drive gate. Many homeowners pick 10 or 12 feet, but your vehicle and the turn into the gate decide the real number."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you are unsure, it costs far less to build a wider gate now than to cut a fence later."
+        }
+      ]
+    },
+    {
+      "heading": "Where the gate goes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put gates where people actually walk. If the path to the trash cans or the driveway crosses the side yard, that is where the gate belongs, even if another spot looks neater on paper. Also think about:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Swing direction.** A gate that swings into a slope, a step, or a downspout will drag or get stuck. Swing it toward the low side or the open side.",
+            "**Clearance.** On a sloped yard, leave enough room under the gate for it to clear the ground through its whole swing.",
+            "**Utilities.** Keep gates and fences clear of meters and equipment the utility companies need to reach."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Single or double gate",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A single gate is simpler and stiffer. A double gate splits a wide opening into two leaves, so each one is lighter and easier to hold up. Double gates need a way to lock the leaf you do not open every day. A drop rod, also called a cane bolt, that drops into a sleeve or a hole in the ground is the usual answer. Over a concrete or gravel drive, plan where that rod will land before the fence is built."
+        }
+      ]
+    },
+    {
+      "heading": "Why gates sag, and how to prevent it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A gate pulls down and away from its hinge post every time it opens. Over time, that force wins unless the gate is built for it."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "**A strong hinge post.** This post carries the whole gate. It should be set deeper and stronger than a line post. For wide or heavy gates, many builders use a steel post or a larger wood post at the hinge side.",
+            "**A square, braced frame.** On a wood gate, a diagonal brace should run from the bottom corner on the hinge side up to the top corner on the latch side. Set the other way, the brace does nothing to stop the sag.",
+            "**Heavy hinges and real fasteners.** Light hinges and short screws work loose. Heavier hinges with through bolts or long structural screws hold far better.",
+            "**A metal frame for wide openings.** Gate frame kits and welded steel frames help wide wood gates and are common inside vinyl gates."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If an older gate already sags, our guide on whether to [repair or replace a fence](/guides/repair-or-replace-fence/) covers fixes like braces and cable kits."
+        }
+      ]
+    },
+    {
+      "heading": "Latches",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Gravity latches** are the most common and easy to use with one hand.",
+            "**Lockable latches** take a padlock and are a good idea on a gate that leads to the street.",
+            "**Two sided latches** let you open the gate from either side, which matters for a backyard you reach from the driveway.",
+            "**Self closing hinges** pull the gate shut behind you, which helps with dogs and small kids."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pool gates follow stricter rules",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A gate in a fence that serves as a pool barrier has its own rules. As one local example, Rutherford County's posted pool barrier requirements call for pedestrian gates that open outward away from the pool, close on their own, and latch on their own, with the latch release placed out of a small child's reach. Our guide to [fence permits in Tennessee](/guides/fence-permits-tennessee/) covers the pool barrier rules in more detail. Ask your codes office what applies at your address before the gate is ordered."
+        }
+      ]
+    },
+    {
+      "heading": "Gates for dogs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If a dog is the reason for the fence, the gate is where most escapes happen. A self closing hinge and a latch the dog cannot nose open help a lot, and so does a small gap under the gate. Our guide to the [best fence for dogs](/guides/best-fence-for-dogs/) has more."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How wide should a fence gate be?",
+      "a": "A walk gate is often about 4 feet wide. If you need to fit a riding mower, a trailer or a vehicle, measure it and add room to spare. Driveway style double gates of 10 or 12 feet are common, but your own equipment decides the width."
+    },
+    {
+      "q": "Why does my fence gate sag?",
+      "a": "Most often the hinge post is leaning or rotting, the gate frame has racked out of square, or the hinges and fasteners are too light. Fixing the post or adding a proper diagonal brace usually solves it."
+    },
+    {
+      "q": "Should a gate swing in or out?",
+      "a": "It depends on the yard. Swing it away from slopes, steps and obstacles so it opens freely. Pool barrier gates have to swing outward, away from the pool."
+    }
+  ],
+  "keepReading": [
+    {
+      "title": "Repair or replace? Signs your fence is done",
+      "href": "/guides/repair-or-replace-fence/"
+    },
+    {
+      "title": "Best fence for dogs in Middle Tennessee",
+      "href": "/guides/best-fence-for-dogs/"
+    },
+    {
+      "title": "Privacy fence options for Middle Tennessee yards",
+      "href": "/guides/privacy-fence-options/"
+    }
+  ],
+  "closing": "Planning a fence with a gate that works? [Request a free estimate](/contact/) and tell us what has to fit through it."
+}
