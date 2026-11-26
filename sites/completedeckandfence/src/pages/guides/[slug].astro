@@ -5,7 +5,8 @@ import Sections from "../../components/Sections.astro";
 import Faqs from "../../components/Faqs.astro";
 import Toc from "../../components/Toc.astro";
 import EstimateSection from "../../components/EstimateSection.astro";
-import { Picture } from "astro:assets";
+import { Picture, getImage } from "astro:assets";
+import { work } from "../../lib/work.js";
 import { IMG } from "../../lib/images.js";
 import { guideImages } from "../../lib/illustrations.js";
 import { SITE, paths, guides, getGuideContent, breadcrumbSchema, faqSchema, absolute, inlineHtml, BUSINESS_ID, PUBLISHED } from "../../lib/site.js";
@@ -21,6 +22,7 @@ const serviceHub = guide.service === "fence" ? { href: paths.fences, label: "Fen
 const more = guides.filter((g) => g.slug !== slug && (g.service === guide.service || g.service === "both" || guide.service === "both") && getGuideContent(g.slug)).slice(0, 4);
 const image = guideImages[slug];
 const project = guide.service === "fence" ? "Fence" : guide.service === "deck" ? "Deck" : "";
+const ogImage = await getImage({ src: image?.src ?? work.woodPrivacy.src, width: 1200, height: 630, fit: "cover", format: "jpg" });
 const article = {
   "@type": "Article",
   headline: guide.title,
@@ -30,9 +32,10 @@ const article = {
   author: { "@id": BUSINESS_ID },
   publisher: { "@id": BUSINESS_ID },
   mainEntityOfPage: absolute(paths.guide(slug)),
+  image: absolute(ogImage.src),
 };
 ---
-<Base title={guide.title} brand={false} description={page.description} path={paths.guide(slug)} schema={[breadcrumbSchema(crumbs), faqSchema(page.faqs), article]} current={paths.guides}>
+<Base title={guide.title} brand={false} image={image?.src} description={page.description} path={paths.guide(slug)} schema={[breadcrumbSchema(crumbs), faqSchema(page.faqs), article]} current={paths.guides}>
   <section class="page-hero page-hero-plain">
     <div class="wrap">
       <Breadcrumbs items={crumbs} />

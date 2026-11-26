@@ -29,4 +29,8 @@ export const guideImages = {
   "deck-railing-stair-code": real(work.whiteDeckStairs),
   "how-to-choose-deck-fence-builder": real(work.deckWirePool),
   "best-time-to-build-deck-fence": real(work.deckBalusters),
+  "deck-resurfacing": real(work.coveredInside),
+  "vinyl-vs-wood-fence": real(work.vinylPrivacy),
+  "fence-gate-guide": real(work.chainDriveGate),
+  "murfreesboro-fence-permit": real(work.woodPrivacy),
 };

@@ -348,6 +348,8 @@ button, input, textarea { font: inherit; color: inherit; }
 .footer-base a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-legal { display: inline-flex; flex-wrap: wrap; gap: 6px 18px; margin-left: 6px; }
 .footer-email { overflow-wrap: anywhere; }
+.footer-profiles { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font-size: 15px; }
+.site-footer .footer-profiles a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgb(255 253 252 / .35); }
 a[href^="tel:"] { white-space: nowrap; }
 .legal a[href^="mailto:"] { overflow-wrap: anywhere; }
 @media (max-width: 900px) {

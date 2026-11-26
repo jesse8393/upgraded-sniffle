@@ -1,0 +1,170 @@
+{
+  "slug": "vinyl-vs-wood-fence",
+  "description": "Upkeep, looks, HOA rules, slopes, gates and dogs. How vinyl and wood privacy fences compare in Middle Tennessee yards, and how to choose.",
+  "dek": "Wood and vinyl are the two most common choices for a privacy fence around Murfreesboro, Nashville and the rest of Middle Tennessee. Both can look great and both can last. They differ most in upfront price, upkeep, how they handle our weather and slopes, and what your HOA will allow. Here is a plain comparison so you can pick the right one for your yard.",
+  "sections": [
+    {
+      "heading": "The short version",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Wood",
+            "Vinyl"
+          ],
+          "rows": [
+            [
+              "Upfront price",
+              "Usually lower",
+              "Usually higher"
+            ],
+            [
+              "Upkeep",
+              "Stain or seal every few years, replace boards as needed",
+              "Wash it; no stain or paint"
+            ],
+            [
+              "Look",
+              "Natural wood that turns gray unless stained",
+              "Smooth, even color"
+            ],
+            [
+              "Colors",
+              "Any stain or paint",
+              "Limited to what the maker offers"
+            ],
+            [
+              "Slopes",
+              "Easy to step or follow the grade",
+              "Panels step well; following a slope is more limited"
+            ],
+            [
+              "Repairs",
+              "Swap a board or a picket",
+              "Replace a panel or part, and match the color"
+            ],
+            [
+              "HOA",
+              "Widely allowed",
+              "Allowed in many neighborhoods, restricted in some"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Prices change with material costs and the yard, so ask for both options on the same bid if you are undecided. Our guide to [what drives the cost of a fence](/guides/fence-cost-middle-tennessee/) explains how fence bids are put together."
+        }
+      ]
+    },
+    {
+      "heading": "Wood privacy fences",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most wood privacy fences in our area use pressure treated pine, with cedar as the step up. Wood is easy to work with, easy to repair one board at a time, and fits almost any style, from a classic dog ear picket to a shadowbox or horizontal board fence."
+        },
+        {
+          "type": "p",
+          "text": "The tradeoff is upkeep. Unfinished wood turns gray, and boards can crack, cup or twist as they dry and go through our wet springs and hot summers. A stain or sealer every few years keeps the color and slows the weathering. The posts usually decide how long a wood fence lasts, so posts rated for ground contact and set deep matter more than the pickets. Our guide to [cedar vs pressure treated pine](/guides/cedar-vs-pressure-treated-fence/) covers the two main wood choices."
+        }
+      ]
+    },
+    {
+      "heading": "Vinyl privacy fences",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vinyl fence is made from PVC. It comes in panels that slot into hollow posts, so it goes up as a system rather than board by board. It never needs stain or paint, it will not rot, and termites have nothing to eat. Most of the upkeep is a wash with a hose and mild soap."
+        },
+        {
+          "type": "p",
+          "text": "A few things to know before you choose vinyl in Middle Tennessee:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Shade and humidity.** In damp, shady spots, vinyl can grow a green film or mildew. It washes off, but in a wooded lot it is a regular chore.",
+            "**Heat and cold.** Vinyl expands in heat and shrinks in cold, which is why it is built with room for movement. It can also get more brittle in cold weather, so a hard hit from a mower or a thrown object in winter is more likely to crack it.",
+            "**Wind.** A solid vinyl privacy fence catches a lot of wind, just like a wood one. Ask how the posts are set and whether the gate posts and bottom rails are reinforced.",
+            "**Color matching.** If a panel is damaged years later, a new one may not match the faded color of the rest exactly."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Slopes and uneven yards",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Many Middle Tennessee yards slope, sometimes a lot. Wood can be stepped in sections or built to follow the ground closely, which keeps gaps under the fence small. Vinyl privacy panels are usually stepped, which can leave triangle shaped gaps under the low end of each panel that need to be filled or planted. Some vinyl styles can rack to follow a gentle slope, but there are limits. Our guide on [fencing a sloped yard](/guides/fence-on-a-slope/) explains stepped and racked fences."
+        }
+      ]
+    },
+    {
+      "heading": "Gates",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gates take the most abuse of any part of a fence. Wood gates can sag over time without a good brace and a strong hinge post. Vinyl gates usually rely on a metal frame or reinforcement inside, and the hinge post often needs reinforcing too. Whichever you pick, ask what holds the gate up. Our [fence gate guide](/guides/fence-gate-guide/) covers widths, hinges and latches."
+        }
+      ]
+    },
+    {
+      "heading": "Dogs and kids",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Both make a solid privacy barrier. Some dogs chew wood, and vinyl gives them nothing to work on. A dog that digs needs a plan along the bottom either way. Our guide to the [best fence for dogs](/guides/best-fence-for-dogs/) goes deeper."
+        }
+      ]
+    },
+    {
+      "heading": "HOA rules",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Many subdivisions around Murfreesboro, Smyrna, Spring Hill and Franklin set rules on fence material, color, height, and which side faces out. Some allow vinyl only in certain colors, and some do not allow it at all. Check your covenants before you fall in love with a style. Our guide to [getting HOA approval for a fence or deck](/guides/hoa-approval-deck-fence/) covers how to submit."
+        }
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wood usually fits best when you want the lowest upfront price, a natural look, a custom style, or a fence that follows a steep slope closely. Vinyl usually fits best when you want to stop staining for good, your yard is fairly level and sunny, and your HOA allows it. If you are torn, ask for both options on the same estimate so you can compare them side by side."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does vinyl fence last longer than wood?",
+      "a": "Vinyl does not rot and never needs stain, so it can outlast a wood fence that is not maintained. A wood fence with good posts that is stained on a regular schedule can also last a long time. How the posts are set matters for both."
+    },
+    {
+      "q": "Is vinyl fencing worth it in Tennessee?",
+      "a": "It can be, especially if you want low upkeep and your yard is fairly level and sunny. In heavy shade, plan on washing off mildew now and then. Compare the upfront price with what years of staining a wood fence would cost you in time or money."
+    },
+    {
+      "q": "Can you paint or stain a vinyl fence?",
+      "a": "Vinyl is made to keep its own color and is not meant to be stained. If you want to change colors over the years, wood is the more flexible choice."
+    }
+  ],
+  "keepReading": [
+    {
+      "title": "Privacy fence options for Middle Tennessee yards",
+      "href": "/guides/privacy-fence-options/"
+    },
+    {
+      "title": "Cedar vs pressure treated pine for a fence",
+      "href": "/guides/cedar-vs-pressure-treated-fence/"
+    },
+    {
+      "title": "What drives the cost of a fence in Middle Tennessee",
+      "href": "/guides/fence-cost-middle-tennessee/"
+    }
+  ],
+  "closing": "Still deciding? [Request a free estimate](/contact/) and we will price wood and vinyl side by side for your yard."
+}

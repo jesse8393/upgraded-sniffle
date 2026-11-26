@@ -13,6 +13,16 @@ export const SITE = {
   email: "completedeckandfence@gmail.com",
   // Where the estimate form sends requests: any endpoint that accepts a JSON POST.
   formEndpoint: "/api/estimate/",
+  // Service area business: the street address stays private, so only the city and state are published.
+  locality: "Murfreesboro",
+  regionCode: "TN",
+  // Days and hours the business answers, as listed on Yelp. Leave empty to hide them.
+  hours: { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "07:00", closes: "18:00" },
+  // Profiles that belong to this business. They feed the footer and the sameAs list in the structured data.
+  profiles: [
+    { name: "Instagram", url: "https://www.instagram.com/completedeckandfence/" },
+    { name: "Yelp", url: "https://www.yelp.com/biz/complete-deck-and-fence-murfreesboro" },
+  ],
 };
 
 export const cities = citiesData;
@@ -97,6 +107,9 @@ export function businessSchema(logoUrl, imageUrl) {
   };
   if (phoneE164) data.telephone = phoneE164;
   if (SITE.email) data.email = SITE.email;
+  if (SITE.locality) data.address = { "@type": "PostalAddress", addressLocality: SITE.locality, addressRegion: SITE.regionCode, addressCountry: "US" };
+  if (SITE.hours?.days?.length) data.openingHoursSpecification = { "@type": "OpeningHoursSpecification", dayOfWeek: SITE.hours.days, opens: SITE.hours.opens, closes: SITE.hours.closes };
+  if (SITE.profiles?.length) data.sameAs = SITE.profiles.map((p) => p.url);
   return data;
 }
 export function breadcrumbSchema(items) {

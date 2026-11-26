@@ -122,6 +122,11 @@ const footerCities = cities.filter((c) => getCityContent(c.slug)).sort((a, b) =>
         <p class="tagline">{SITE.tagline}</p>
         {phoneDisplay && <p><a class="footer-phone" href={phoneHref}>{phoneDisplay}</a></p>}
         {SITE.email && <p><EmailLink class="footer-email" /></p>}
+        {SITE.profiles?.length > 0 && (
+          <p class="footer-profiles">
+            {SITE.profiles.map((p) => <a href={p.url} rel="noopener me" target="_blank">{p.name}</a>)}
+          </p>
+        )}
       </div>
       {!focus && (
         <nav class="footer-col" aria-label="Services">

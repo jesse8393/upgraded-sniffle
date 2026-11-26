@@ -1,0 +1,134 @@
+{
+  "slug": "murfreesboro-fence-permit",
+  "description": "Building a fence inside Murfreesboro city limits? A permit is required. Who can apply, where a fence can go, easements, and what changes outside the city.",
+  "dek": "If your home is inside Murfreesboro city limits, a new fence needs a city permit. If it sits outside the city in Rutherford County, the county uses a notarized form instead. Here is how to tell which applies to you, what the city looks at, and the placement rules that catch people off guard. Rules change, so confirm the details with the office before you build.",
+  "sections": [
+    {
+      "heading": "First, are you inside city limits?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Murfreesboro mailing address does not mean the city's rules apply. Plenty of homes with a Murfreesboro address sit in unincorporated Rutherford County. Your property record with the county shows which side of the line you are on. If you are outside the city, skip down to the county section."
+        }
+      ]
+    },
+    {
+      "heading": "Inside the city: a permit is required",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The City of Murfreesboro treats a fence as an accessory structure, and the city says a permit is required to build, alter, enlarge, move or demolish one. That means replacing an old fence usually needs a permit too, not just building a new one."
+        },
+        {
+          "type": "p",
+          "text": "Homeowners can pull their own fence permit for work at their primary residence. Applications go through the Murfreesboro Building and Codes Department at City Hall on West Vine Street. The fee is based on the value of the work. Ask what drawing the city wants with the application. Most offices want to see where the fence will go on your lot, including the property lines and any easements, so have your plat or survey handy."
+        }
+      ]
+    },
+    {
+      "heading": "Where a fence can go in Murfreesboro",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The city lists several placement rules worth knowing before you lay out the fence line:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**No property line setback, but no crossing the line.** You can build up to your line. The fence cannot sit on a neighbor's land.",
+            "**Easements and the right of way.** Fences are not allowed in drainage or utility easements, or in the public right of way, without written approval from the city.",
+            "**Mechanical equipment and meters.** Keep the fence 3 feet from mechanical equipment such as an air conditioning unit, and do not fence in meters."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Drainage easements are the one that surprises people most. Many newer subdivisions around Murfreesboro have them along the back or side of the lot to carry storm water. Your plat shows where they run. Our guide to [fences and property lines in Tennessee](/guides/fence-property-line-tennessee/) explains how to read a plat and find your corner pins."
+        }
+      ]
+    },
+    {
+      "heading": "Outside the city: Rutherford County's fence form",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In unincorporated Rutherford County, the county says a building permit is not required for a fence up to 7 feet tall. Instead, the Rutherford County Planning Department asks for a Fence Design Guideline Affidavit for every fence. The form has to be notarized, and the county lists no charge for filing it. It is easy to miss, so put it on the list early."
+        }
+      ]
+    },
+    {
+      "heading": "Call 811 before anyone digs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tennessee law calls for a locate request through Tennessee 811 before digging. The service asks for at least three working days' notice, and the request stays valid for fifteen calendar days after the start date on the ticket. A fence line can cross gas, water, electric and cable lines, so this step matters on every fence."
+        }
+      ]
+    },
+    {
+      "heading": "HOA approval is a separate step",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A city permit does not speak for your homeowners association, and HOA approval does not replace the permit. Many Murfreesboro subdivisions set their own rules on fence height, material, color, and which side faces out. Our guide to [getting HOA approval for a fence or deck](/guides/hoa-approval-deck-fence/) covers how to submit."
+        }
+      ]
+    },
+    {
+      "heading": "Pools",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A fence that serves as a pool barrier is held to a stricter standard than a yard fence, including gate rules. If a pool is in the plans now or later, say so before the fence is designed. Our [fence permits in Tennessee](/guides/fence-permits-tennessee/) guide covers the pool barrier basics."
+        }
+      ]
+    },
+    {
+      "heading": "What to ask the city before you build",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Is my address inside city limits?",
+            "Does my fence need a permit, and what do you need to see with the application?",
+            "Are there easements on my lot, and can a fence go in any of them?",
+            "Are there limits near the street, a corner, or a driveway?",
+            "How long does review usually take right now?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Write down who you spoke with and the date."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a permit to build a fence in Murfreesboro?",
+      "a": "Inside city limits, yes. The city requires a permit to build, alter, enlarge, move or demolish a fence. Outside city limits in Rutherford County, a building permit is not required for a fence up to 7 feet tall, but the county asks for a notarized Fence Design Guideline Affidavit before installation."
+    },
+    {
+      "q": "Can I pull my own fence permit in Murfreesboro?",
+      "a": "The city allows homeowners to pull their own fence permit for work at their primary residence. If you hire a builder, ask them to handle it."
+    },
+    {
+      "q": "Can I put a fence in a drainage easement in Murfreesboro?",
+      "a": "Not without written approval from the city. Check your plat before you lay out the fence line."
+    }
+  ],
+  "keepReading": [
+    {
+      "title": "Do you need a permit for a fence in Tennessee?",
+      "href": "/guides/fence-permits-tennessee/"
+    },
+    {
+      "title": "Fences and property lines in Tennessee",
+      "href": "/guides/fence-property-line-tennessee/"
+    },
+    {
+      "title": "Fence installation in Murfreesboro",
+      "href": "/fence-company-murfreesboro-tn/"
+    }
+  ],
+  "closing": "Building a fence in Murfreesboro? [Request a free estimate](/contact/) and we will check the rules for your address before we price the job."
+}

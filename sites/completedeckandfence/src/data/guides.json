@@ -24,7 +24,7 @@
     "title": "Cedar vs Pressure Treated Pine for a Fence",
     "angle": "How the two woods differ in look, stability, rot resistance, weight, staining, and how they weather in Tennessee humidity. Why posts matter more than pickets." },
   { "slug": "fence-on-a-slope", "service": "fence", "keyword": "fence on a slope",
-    "title": "How to Fence a Sloped Yard",
+    "title": "How to Fence a Sloped Yard in Middle Tennessee",
     "angle": "Stepped versus racked fence panels, gaps under the fence on uneven ground, keeping dogs in on a hill, drainage, and how slope changes post spacing and gate placement." },
   { "slug": "best-fence-for-dogs", "service": "fence", "keyword": "best fence for dogs",
     "title": "Choosing the Best Fence for Dogs",
@@ -39,5 +39,9 @@
   {"slug": "repair-or-replace-fence", "service": "fence", "keyword": "repair or replace fence", "title": "Repair or Replace? Signs Your Fence Is Done", "eyebrow": "Fence guide", "verbatim": true, "published": "2026-10-04", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
   {"slug": "deck-railing-stair-code", "service": "deck", "keyword": "deck railing code Tennessee", "title": "Deck Railing and Stair Code Basics in Tennessee", "eyebrow": "Deck guide", "verbatim": true, "published": "2026-10-04", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
   {"slug": "how-to-choose-deck-fence-builder", "service": "both", "keyword": "how to choose a deck builder", "title": "How to Choose a Deck or Fence Builder in Tennessee", "eyebrow": "Planning guide", "verbatim": true, "published": "2026-10-04", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
-  {"slug": "best-time-to-build-deck-fence", "service": "both", "keyword": "best time to build a deck", "title": "Best Time to Build a Deck or Fence in Tennessee", "eyebrow": "Planning guide", "verbatim": true, "published": "2026-10-04", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."}
+  {"slug": "best-time-to-build-deck-fence", "service": "both", "keyword": "best time to build a deck", "title": "Best Time to Build a Deck or Fence in Tennessee", "eyebrow": "Planning guide", "verbatim": true, "published": "2026-10-04", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
+  {"slug": "deck-resurfacing", "service": "deck", "keyword": "deck resurfacing", "title": "Deck Resurfacing: New Boards on an Old Frame", "eyebrow": "Deck guide", "verbatim": true, "published": "2026-11-26", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
+  {"slug": "vinyl-vs-wood-fence", "service": "fence", "keyword": "vinyl vs wood fence", "title": "Vinyl vs Wood Privacy Fence in Middle Tennessee", "eyebrow": "Fence guide", "verbatim": true, "published": "2026-11-26", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
+  {"slug": "fence-gate-guide", "service": "fence", "keyword": "fence gate", "title": "Fence Gates: Sizes, Hinges and Latches That Last", "eyebrow": "Fence guide", "verbatim": true, "published": "2026-11-26", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."},
+  {"slug": "murfreesboro-fence-permit", "service": "fence", "keyword": "Murfreesboro fence permit", "title": "Murfreesboro Fence Permit: What Homeowners Need to Know", "eyebrow": "Fence guide", "verbatim": true, "published": "2026-11-26", "angle": "Owner supplied article, published word for word. Edit the source markdown and re import instead of rewriting."}
 ]
